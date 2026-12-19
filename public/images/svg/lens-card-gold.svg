@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="300" viewBox="0 0 520 300" font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif" role="img">
+  <title>Gold Quant System</title>
+  <desc>Liquid glass card: Gold Quant System</desc>
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131A3E"/>
+      <stop offset="55%" stop-color="#0E1334"/>
+      <stop offset="100%" stop-color="#0B1030"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#667EEA"/>
+      <stop offset="40%" stop-color="#00D4FF"/>
+      <stop offset="75%" stop-color="#764BA2"/>
+      <stop offset="100%" stop-color="#667EEA"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE9A8"/>
+      <stop offset="45%" stop-color="#E3B341"/>
+      <stop offset="100%" stop-color="#8A5A00"/>
+    </linearGradient>
+    <radialGradient id="cbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#764BA2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#764BA2" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="gDropClip"><circle cx="452" cy="64" r="36"/></clipPath>
+    <filter id="gDropLens" filterUnits="userSpaceOnUse" x="410.8" y="22.8" width="82.4" height="82.4">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="5" result="nz"/>
+      <feGaussianBlur in="nz" stdDeviation="1.6" result="nb"/>
+      <feDisplacementMap in="SourceGraphic" in2="nb" scale="18" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="gCardClip"><rect x="8" y="8" width="504" height="284" rx="26"/></clipPath>
+    <clipPath id="ingotClip"><rect x="50" y="160" width="100" height="52" rx="6"/></clipPath>    <radialGradient id="dropBody" cx="36%" cy="30%" r="78%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="32%" stop-color="#CFE4FF" stop-opacity="0.08"/>
+      <stop offset="68%" stop-color="#8FB4FF" stop-opacity="0.05"/>
+      <stop offset="90%" stop-color="#6D8CF0" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#E2F2FF" stop-opacity="0.42"/>
+    </radialGradient>
+    <radialGradient id="causticGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#BFF4FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#BFF4FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E4EEFF"/>
+      <stop offset="100%" stop-color="#B8D4FF"/>
+    </linearGradient>
+    <filter id="soft2" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <filter id="soft4" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="glow8" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <g>
+    <rect x="8" y="8" width="504" height="284" rx="26" fill="url(#cardBg)"/>
+    <g clip-path="url(#gCardClip)">
+    <ellipse cx="430" cy="56" rx="96" ry="72" fill="url(#cbCyan)" opacity="0.22">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -22 14; 0 0" dur="17s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </ellipse>
+    <ellipse cx="118" cy="244" rx="110" ry="80" fill="url(#cbViolet)" opacity="0.2">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 26 -16; 0 0" dur="21s" begin="-3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </ellipse>
+    <g stroke="#6B84C8" stroke-opacity="0.1" stroke-width="1">
+      <line x1="92" y1="0" x2="92" y2="300"/>
+      <line x1="184" y1="0" x2="184" y2="300"/>
+      <line x1="276" y1="0" x2="276" y2="300"/>
+      <line x1="368" y1="0" x2="368" y2="300"/>
+      <line x1="460" y1="0" x2="460" y2="300"/>
+      <line x1="0" y1="92" x2="520" y2="92"/>
+      <line x1="0" y1="184" x2="520" y2="184"/>
+      <line x1="0" y1="276" x2="520" y2="276"/>
+    </g>
+    <circle cx="300" cy="150" r="0.8" fill="#BFE0FF" opacity="0.1"><animate attributeName="opacity" values="0.08;0.5;0.08" dur="4.5s" begin="1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></circle>
+    <circle cx="420" cy="210" r="0.9" fill="#BFE0FF" opacity="0.1"><animate attributeName="opacity" values="0.08;0.5;0.08" dur="5.2s" begin="2.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/></circle>
+    </g>
+  <ellipse cx="455.6" cy="103" rx="26.64" ry="7.2" fill="#03040f" opacity="0.35" filter="url(#soft4)"/>
+  <g clip-path="url(#gDropClip)">
+    <g filter="url(#gDropLens)"><g transform="translate(-180.8,-25.6) scale(1.4)">    <rect x="0" y="0" width="520" height="300" fill="url(#cardBg)"/>
+    <ellipse cx="430" cy="56" rx="96" ry="72" fill="url(#cbCyan)" opacity="0.22">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -22 14; 0 0" dur="17s" begin="0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </ellipse>
+    <ellipse cx="118" cy="244" rx="110" ry="80" fill="url(#cbViolet)" opacity="0.2">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 26 -16; 0 0" dur="21s" begin="-3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </ellipse>
+    <g stroke="#A9C0FF" stroke-opacity="0.8" stroke-width="1.5">
+      <line x1="46" y1="0" x2="46" y2="300"/>
+      <line x1="92" y1="0" x2="92" y2="300"/>
+      <line x1="138" y1="0" x2="138" y2="300"/>
+      <line x1="184" y1="0" x2="184" y2="300"/>
+      <line x1="230" y1="0" x2="230" y2="300"/>
+      <line x1="276" y1="0" x2="276" y2="300"/>
+      <line x1="322" y1="0" x2="322" y2="300"/>
+      <line x1="368" y1="0" x2="368" y2="300"/>
+      <line x1="414" y1="0" x2="414" y2="300"/>
+      <line x1="460" y1="0" x2="460" y2="300"/>
+      <line x1="506" y1="0" x2="506" y2="300"/>
+      <line x1="0" y1="46" x2="520" y2="46"/>
+      <line x1="0" y1="92" x2="520" y2="92"/>
+      <line x1="0" y1="138" x2="520" y2="138"/>
+      <line x1="0" y1="184" x2="520" y2="184"/>
+      <line x1="0" y1="230" x2="520" y2="230"/>
+      <line x1="0" y1="276" x2="520" y2="276"/>
+    </g>
+</g></g>
+  </g>
+  <circle cx="452" cy="64" r="36" fill="url(#dropBody)"/>
+  <path d="M417.81,54.84 A35.4,35.4 0 0 0 448.91,28.73" fill="none" stroke="#7FD9FF" stroke-opacity="0.30" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M486.19,73.16 A35.4,35.4 0 0 0 461.16,98.19" fill="none" stroke="#B892FF" stroke-opacity="0.18" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="452" cy="64" r="36" fill="none" stroke="#D6EAFF" stroke-opacity="0.30" stroke-width="1.1"/>
+  <ellipse cx="439.76" cy="48.88" rx="10.8" ry="6.12" fill="#FFFFFF" opacity="0.5" transform="rotate(-24 439.76 48.88)" filter="url(#soft4)"/>
+  <circle cx="449.12" cy="40.96" r="1.98" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="459.92" cy="102" rx="19.8" ry="6.48" fill="url(#causticGrad)" opacity="0.5" filter="url(#soft2)"/>
+    <rect x="8" y="8" width="504" height="284" rx="26" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+    <rect x="8" y="8" width="504" height="284" rx="26" fill="none" stroke="#EAF4FF" stroke-opacity="0.5"
+      stroke-width="2" stroke-dasharray="30 1524" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="0;-1554" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+  <g>
+    <rect x="56" y="192" width="40" height="15" rx="3" fill="url(#goldGrad)"/>
+    <rect x="98" y="192" width="40" height="15" rx="3" fill="url(#goldGrad)"/>
+    <rect x="77" y="172" width="40" height="15" rx="3" fill="url(#goldGrad)"/>
+    <g clip-path="url(#ingotClip)">
+      <rect x="8" y="160" width="30" height="56" fill="#FFFFFF" opacity="0.4">
+        <animateTransform attributeName="transform" type="translate" values="0 0;150 0" dur="3.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <polyline points="44,152 70,140 92,146 114,122 136,128 150,108" fill="none" stroke="#FFD97A" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+    <polyline points="44,152 70,140 92,146 114,122 136,128 150,108" fill="none" stroke="#FFF6D8" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 230" stroke-dashoffset="244">
+      <animate attributeName="stroke-dashoffset" values="244;0" dur="2.8s" repeatCount="indefinite"/>
+    </polyline>
+    <circle cx="150" cy="108" r="2.8" fill="#FFD97A">
+      <animate attributeName="opacity" values="1;0.6;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="108" r="2.8" fill="none" stroke="#FFD97A" stroke-width="1.3">
+      <animate attributeName="r" values="2.8;7.5;2.8" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0;0.55" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M150,88 l1.6,4 4,1.6 -4,1.6 -1.6,4 -1.6,-4 -4,-1.6 4,-1.6 Z" fill="#FFE9A8">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 151.6 94;180 151.6 94" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+    <text x="176" y="120" font-size="24" font-weight="800" fill="#F2F6FF" letter-spacing="0.5">Gold Quant System</text>
+    <line x1="176" y1="130" x2="232" y2="130" stroke="#00D4FF" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+    <text x="176" y="150" font-size="11" fill="#A9B8E6">A quantitative software project focused on</text>
+    <text x="176" y="167" font-size="11" fill="#A9B8E6">gold market analysis and intelligent</text>
+    <text x="176" y="184" font-size="11" fill="#A9B8E6">prediction systems.</text>
+    <rect x="176" y="212" width="122.2" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <circle cx="189" cy="225" r="3" fill="#FFD97A"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/></circle>
+    <text x="199" y="229" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#CFE0FF">IN DEVELOPMENT</text>
+    <rect x="310.2" y="212" width="128.5" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <text x="324.2" y="229" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#7FD9FF">GOLD PREDICTION</text>
+  </g>
+</svg>
